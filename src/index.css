@@ -1,0 +1,362 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Light Theme - Soft & Welcoming */
+    --background: 0 0% 99%;
+    --foreground: 240 9% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 9% 15%;
+    --card-hover: 210 20% 97%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 9% 15%;
+
+    --primary: var(--theme-primary);
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: var(--theme-primary-hover);
+
+    --secondary: 210 20% 96%;
+    --secondary-foreground: 240 9% 25%;
+    --secondary-hover: 210 20% 92%;
+
+    --muted: 210 20% 96%;
+    --muted-foreground: 240 5% 45%;
+
+    --accent: 220 15% 95%;
+    --accent-foreground: 240 9% 25%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: var(--theme-primary);
+
+    --radius: 1rem;
+
+    /* Custom tokens for calm design */
+    --soft-shadow: 220 3% 15%;
+    --gentle-border: 220 13% 88%;
+    --warm-gray: 30 5% 85%;
+    --cool-gray: 210 5% 85%;
+
+    /* Theme indicator */
+    --theme-indicator: var(--theme-primary);
+
+    /* Color theme system - Default Blue */
+    --theme-primary: 217 91% 60%;
+    --theme-primary-hover: 217 91% 55%;
+    --theme-primary-light: 217 91% 70%;
+
+    /* Pro/Con/Other colors */
+    --pro-color: 120 60% 50%;
+    --pro-bg: 120 60% 95%;
+    --con-color: 0 60% 50%;
+    --con-bg: 0 60% 95%;
+    --other-color: 280 60% 50%;
+    --other-bg: 280 60% 95%;
+
+    /* Button specific colors */
+    --button-pink: 330 100% 60%;
+    --button-red: 0 100% 50%;
+    --button-orange: 25 100% 50%;
+    --button-black: 0 0% 10%;
+  }
+
+  /* Color Themes */
+  .theme-blue {
+    --theme-primary: 217 91% 60%;
+    --theme-primary-hover: 217 91% 55%;
+    --theme-primary-light: 217 91% 70%;
+  }
+
+  .theme-purple {
+    --theme-primary: 270 91% 60%;
+    --theme-primary-hover: 270 91% 55%;
+    --theme-primary-light: 270 91% 70%;
+  }
+
+  .theme-green {
+    --theme-primary: 150 91% 50%;
+    --theme-primary-hover: 150 91% 45%;
+    --theme-primary-light: 150 91% 60%;
+  }
+
+  .theme-orange {
+    --theme-primary: 25 91% 60%;
+    --theme-primary-hover: 25 91% 55%;
+    --theme-primary-light: 25 91% 70%;
+  }
+
+  .theme-pink {
+    --theme-primary: 330 91% 60%;
+    --theme-primary-hover: 330 91% 55%;
+    --theme-primary-light: 330 91% 70%;
+  }
+
+  .dark {
+    /* True Black Dark Theme */
+    --background: 0 0% 0%;
+    --foreground: 0 0% 90%;
+
+    --card: 0 0% 3%;
+    --card-foreground: 0 0% 90%;
+    --card-hover: 0 0% 6%;
+
+    --popover: 0 0% 3%;
+    --popover-foreground: 0 0% 90%;
+
+    --primary: var(--theme-primary);
+    --primary-foreground: 0 0% 5%;
+    --primary-hover: var(--theme-primary-hover);
+
+    --secondary: 0 0% 8%;
+    --secondary-foreground: 0 0% 85%;
+    --secondary-hover: 0 0% 12%;
+
+    --muted: 0 0% 8%;
+    --muted-foreground: 0 0% 60%;
+
+    --accent: 0 0% 8%;
+    --accent-foreground: 0 0% 85%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 90%;
+
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: var(--theme-primary);
+
+    /* Custom tokens for dark mode */
+    --soft-shadow: 0 0% 0%;
+    --gentle-border: 0 0% 12%;
+    --warm-gray: 0 0% 20%;
+    --cool-gray: 0 0% 20%;
+
+    /* Theme indicator */
+    --theme-indicator: var(--theme-primary);
+
+    /* Pro/Con/Other colors for dark mode */
+    --pro-color: 120 60% 60%;
+    --pro-bg: 120 60% 10%;
+    --con-color: 0 60% 60%;
+    --con-bg: 0 60% 10%;
+    --other-color: 280 60% 60%;
+    --other-bg: 280 60% 10%;
+
+    /* Button specific colors for dark mode */
+    --button-pink: 330 100% 70%;
+    --button-red: 0 100% 60%;
+    --button-orange: 25 100% 60%;
+    --button-black: 0 0% 80%;
+  }
+
+  .hacker {
+    /* Hacker Theme - Matrix Style */
+    --background: 0 0% 0%;
+    --foreground: 120 100% 50%;
+
+    --card: 0 0% 2%;
+    --card-foreground: 120 100% 50%;
+    --card-hover: 120 100% 5%;
+
+    --popover: 0 0% 2%;
+    --popover-foreground: 120 100% 50%;
+
+    --primary: 120 100% 50%;
+    --primary-foreground: 0 0% 0%;
+    --primary-hover: 120 100% 45%;
+
+    --secondary: 120 100% 8%;
+    --secondary-foreground: 120 100% 80%;
+    --secondary-hover: 120 100% 12%;
+
+    --muted: 120 100% 8%;
+    --muted-foreground: 120 100% 60%;
+
+    --accent: 120 100% 8%;
+    --accent-foreground: 120 100% 80%;
+
+    --destructive: 0 100% 50%;
+    --destructive-foreground: 0 0% 0%;
+
+    --border: 120 100% 15%;
+    --input: 120 100% 15%;
+    --ring: 120 100% 50%;
+
+    /* Custom tokens for hacker mode */
+    --soft-shadow: 120 100% 10%;
+    --gentle-border: 120 100% 12%;
+    --warm-gray: 120 50% 20%;
+    --cool-gray: 120 50% 20%;
+
+    /* Theme indicator */
+    --theme-indicator: 120 100% 50%;
+
+    /* Hacker-specific */
+    --matrix-glow: 120 100% 50%;
+    --terminal-bg: 0 0% 1%;
+
+    /* Override theme colors for hacker mode */
+    --theme-primary: 120 100% 50%;
+    --theme-primary-hover: 120 100% 45%;
+    --theme-primary-light: 120 100% 60%;
+
+    /* Pro/Con/Other colors for hacker mode */
+    --pro-color: 120 100% 50%;
+    --pro-bg: 120 100% 8%;
+    --con-color: 0 100% 50%;
+    --con-bg: 0 100% 8%;
+    --other-color: 280 100% 50%;
+    --other-bg: 280 100% 8%;
+
+    /* Button specific colors for hacker mode */
+    --button-pink: 330 100% 60%;
+    --button-red: 0 100% 50%;
+    --button-orange: 25 100% 50%;
+    --button-black: 120 100% 80%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground transition-colors duration-500;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  .hacker body,
+  .hacker * {
+    font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace !important;
+  }
+}
+
+@layer components {
+  /* Typewriter Effect */
+  .typewriter {
+    overflow: hidden;
+    border-right: 0.15em solid;
+    border-color: hsl(var(--theme-indicator));
+    white-space: nowrap;
+    animation: typing 3.5s steps(40, end), blink-caret 0.75s step-end infinite;
+  }
+
+  @keyframes typing {
+    from { width: 0; }
+    to { width: 100%; }
+  }
+
+  @keyframes blink-caret {
+    from, to { border-color: transparent; }
+    50% { border-color: hsl(var(--theme-indicator)); }
+  }
+
+  /* Matrix-style glow effect for hacker mode */
+  .hacker .matrix-glow {
+    text-shadow: 0 0 5px hsl(var(--matrix-glow)), 0 0 10px hsl(var(--matrix-glow)), 0 0 15px hsl(var(--matrix-glow));
+  }
+
+  /* Smooth card animations */
+  .card-gentle {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 
+      0 1px 3px 0 hsl(var(--soft-shadow) / 0.1),
+      0 1px 2px 0 hsl(var(--soft-shadow) / 0.06);
+  }
+
+  .card-gentle:hover {
+    transform: translateY(-2px);
+    box-shadow: 
+      0 4px 6px -1px hsl(var(--soft-shadow) / 0.1),
+      0 2px 4px -1px hsl(var(--soft-shadow) / 0.06);
+  }
+
+  .hacker .card-gentle:hover {
+    box-shadow: 
+      0 0 20px hsl(var(--matrix-glow) / 0.3),
+      0 4px 6px -1px hsl(var(--soft-shadow) / 0.1);
+  }
+
+  /* Draggable cards */
+  .draggable-card {
+    cursor: grab;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .draggable-card:active {
+    cursor: grabbing;
+    transform: rotate(2deg) scale(1.02);
+    box-shadow: 0 8px 25px hsl(var(--soft-shadow) / 0.15);
+  }
+
+  /* Slide animations for card transitions */
+  .slide-left {
+    animation: slide-left 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .slide-right {
+    animation: slide-right 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  @keyframes slide-left {
+    0% { transform: translateX(100%); opacity: 0; }
+    100% { transform: translateX(0); opacity: 1; }
+  }
+
+  @keyframes slide-right {
+    0% { transform: translateX(-100%); opacity: 0; }
+    100% { transform: translateX(0); opacity: 1; }
+  }
+
+  /* Bounce animation */
+  .bounce-in {
+    animation: bounce-in 0.6s ease-out;
+  }
+
+  @keyframes bounce-in {
+    0% { transform: scale(0.3); opacity: 0; }
+    50% { transform: scale(1.05); }
+    70% { transform: scale(0.9); }
+    100% { transform: scale(1); opacity: 1; }
+  }
+
+  /* Pulse glow effect */
+  .pulse-glow {
+    animation: pulse-glow 2s infinite;
+  }
+
+  @keyframes pulse-glow {
+    0%, 100% { box-shadow: 0 0 5px hsl(var(--primary) / 0.4); }
+    50% { box-shadow: 0 0 20px hsl(var(--primary) / 0.6); }
+  }
+
+  /* Theme toggle animations */
+  .theme-transition {
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* QR Code container styling */
+  .qr-container {
+    background: hsl(var(--card));
+    border: 1px solid hsl(var(--gentle-border));
+    border-radius: calc(var(--radius) * 0.75);
+    padding: 1rem;
+    transition: all 0.3s ease;
+  }
+
+  .qr-container:hover {
+    background: hsl(var(--card-hover));
+    border-color: hsl(var(--border));
+  }
+}
